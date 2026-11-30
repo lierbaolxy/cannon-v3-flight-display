@@ -26,6 +26,8 @@ LSM6DS3 六轴数据实时驱动 1.44" ST7735 屏上的 3D 线框飞机，同屏
 板级资料：[juma_cannon_v3_schematic.html](juma_cannon_v3_schematic.html)（功能级原理图，实测重建）、
 [juma_cannon_v3_pinout.csv](juma_cannon_v3_pinout.csv)（引脚网络表，含电平与实测状态）。
 
+实物照片：[正面](docs/images/cannon_v3_board_front.jpg) · [背面](docs/images/cannon_v3_board_back.jpg)。
+
 ## 2. 接线
 
 ### 屏幕（SPI2）
